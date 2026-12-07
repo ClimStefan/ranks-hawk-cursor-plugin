@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ranks-hawk": {
+      "url": "https://www.rankshawk.com/api/mcp"
+    }
+  }
+}

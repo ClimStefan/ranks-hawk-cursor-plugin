@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ranks-hawk",
+  "displayName": "Ranks Hawk",
+  "version": "1.0.0",
+  "description": "Ranks Hawk watches your competitors' search rankings, scores every keyword by how beatable it actually is, and hands your team a prioritized list to act on — instead of a raw data dump you have to triage yourself. Connect it and ask for your weekly digest, your next content target, or a deep-dive on any tracked competitor; it reads your own Search Console data alongside competitor rankings, new pages, backlinks, and AI-answer citations, and tells you what's worth a content meeting and what's noise. All 15 tools are read-only and scoped to your own account — nothing is ever written back, and no other user's data is reachable.",
+  "author": {
+    "name": "Ranks Hawk",
+    "email": "stefan@rankshawkteam.com",
+    "url": "https://www.rankshawk.com"
+  },
+  "homepage": "https://www.rankshawk.com",
+  "keywords": ["seo", "competitor analysis", "keyword research", "backlinks", "content strategy", "marketing"]
+}

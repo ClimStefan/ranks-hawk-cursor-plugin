@@ -1,0 +1,22 @@
+---
+description: Ranks Hawk competitor SEO MCP server — use when the user asks about competitor rankings, keyword opportunities, content briefs, backlink prospecting, content decay, or a specific competitor's strategy, scoped to their own Ranks Hawk account.
+alwaysApply: false
+---
+
+Ranks Hawk's `ranks-hawk` MCP server exposes 15 read-only tools scoped to the signed-in user's own
+account. Nothing is ever written back, and no other user's data is reachable.
+
+Five workflows cover most requests — each one chains specific tools in a specific order. Full
+step-by-step detail for each lives in this repo's `skills/` folder (`weekly-seo-checkin`,
+`find-next-content-target`, `backlink-outreach-prep`, `content-decay-audit`,
+`competitor-deep-dive`); load the matching skill before calling tools rather than guessing the
+chain from tool names alone, since several tools depend on fields returned by an earlier call in
+the same chain (for example, `get_content_brief` only works correctly with fields straight from
+`find_keyword_opportunity` — never call it standalone).
+
+Quick map from user intent to workflow:
+- "what happened this week" / digest → `weekly-seo-checkin`
+- "what should I write next" / content brief → `find-next-content-target`
+- "backlink opportunities" / outreach → `backlink-outreach-prep`
+- "what's losing traffic" / refresh → `content-decay-audit`
+- names a specific competitor → `competitor-deep-dive`
